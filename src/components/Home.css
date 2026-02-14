@@ -1,0 +1,68 @@
+.Container{
+    display: flex;
+    align-items: center;
+    height: 100vh;
+    border: 1px solid rgb(0, 0, 0);
+    padding: 10px;
+
+
+}
+/* Poora Page */
+.MainWrapper {
+    padding: 20px;
+    font-family: Arial, sans-serif;
+}
+
+/* Form Styling */
+.FormSection {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 300px;
+    margin-bottom: 20px;
+}
+
+/* Cards Wrapper - Yahan 'flex-wrap' zaroori hai */
+.CardsContainer {
+    display: flex;
+    flex-wrap: wrap; /* Isse cards niche shift honge jab jagah nahi hogi */
+    gap: 20px;
+    justify-content: center;
+    padding: 20px;
+    border: 1px solid #ddd;
+}
+
+/* Individual Card Styling */
+.Cards {
+    height: 320px;
+    width: 220px;
+    border: 2px solid #ff4d4d;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    background: #fff;
+}
+
+.Cards img {
+    height: 150px; /* Thoda bada kiya taaki dikhe */
+    width: 100%;
+    object-fit: cover; /* Image khrab nahi hogi */
+    border-radius: 5px;
+}
+
+.Cards p {
+    margin: 10px 0;
+    font-weight: bold;
+}
+
+.Cards button {
+    cursor: pointer;
+    background-color: #ff4d4d;
+    color: white;
+    border: none;
+    padding: 5px 15px;
+    border-radius: 5px;
+}
